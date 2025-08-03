@@ -9,3 +9,4 @@
 # lightprotocol
 # lightprotocolsapp
 # lightprotocolsapp
+# lightproto
